@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36">
+<style>@keyframes flow{to{stroke-dashoffset:-1200}}@media(prefers-reduced-motion:no-preference){.pulse{animation:flow 12s linear infinite}}</style>
+<defs><linearGradient id="ridge"><stop stop-color="#408897" stop-opacity=".08"/><stop offset=".5" stop-color="#39bfae"/><stop offset="1" stop-color="#408897" stop-opacity=".08"/></linearGradient></defs>
+<path d="M0 24H546L561 18 572 21 586 10 591 15 602 4 617 20 626 13 641 24H1200" stroke="url(#ridge)" fill="none" stroke-width="2"/>
+<path class="pulse" d="M0 24H546L561 18 572 21 586 10 591 15 602 4 617 20 626 13 641 24H1200" pathLength="1200" stroke="#66ddcf" fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9 17 1172"/>
+</svg>
