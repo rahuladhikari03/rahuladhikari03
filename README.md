@@ -1,10 +1,10 @@
 ![Rahul Singh Adhikari, software engineer based in Noida, India](./summit.svg)
 
-I build Flutter apps for Android and iOS. My work includes attendance, exam registration and QR check-ins for students and staff.
+I build Flutter apps for Android and iOS.
 
-I'm learning data engineering with Python and SQL. One question I want to explore is how to turn a stream of attendance events into a reliable daily report when a device sends the same scan twice.
+I'm learning data engineering with Python and SQL.
 
-[LinkedIn](https://www.linkedin.com/in/rahul-singh-adhikari-rsa/) · [My travel films](https://youtube.com/@rahulsinghadhikari.03) · [Public contributions](https://github.com/adhikarijii#js-contribution-activity-description)
+[LinkedIn](https://www.linkedin.com/in/rahul-singh-adhikari-rsa/) · [Public contributions](https://github.com/adhikarijii#js-contribution-activity-description)
 
 ## Selected projects
 
@@ -21,5 +21,3 @@ I'm learning data engineering with Python and SQL. One question I want to explor
 **Later** · Schedule jobs with Airflow and explore dbt, Spark and AWS
 
 ![Flutter](https://img.shields.io/badge/Flutter-112c43?logo=flutter) ![Dart](https://img.shields.io/badge/Dart-112c43?logo=dart) ![Firebase](https://img.shields.io/badge/Firebase-112c43?logo=firebase) ![Python](https://img.shields.io/badge/Python-112c43?logo=python) ![Jupyter](https://img.shields.io/badge/Jupyter-112c43?logo=jupyter)
-
-Outside work, I trek in the Himalayas and make short films about the routes I walk.
