@@ -1,5 +1,6 @@
 """Build a public repository activity graphic with the Python standard library."""
 import json
+import os
 from datetime import date, datetime, timedelta, timezone
 from collections import Counter
 from pathlib import Path
@@ -13,6 +14,8 @@ def public_pages(endpoint):
         join = "&" if "?" in endpoint else "?"
         url = f"https://api.github.com/{endpoint}{join}per_page=100&page={page}"
         request = Request(url, headers={"User-Agent": "Himalayan-profile"})
+        if token := os.getenv("GH_TOKEN"):
+            request.add_header("Authorization", f"Bearer {token}")
         with urlopen(request, timeout=20) as response:
             rows = json.load(response)
         if not isinstance(rows, list):
