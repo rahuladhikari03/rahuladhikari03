@@ -1,4 +1,4 @@
-![Rahul Singh Adhikari, software engineer based in Noida, India](./summit.svg?v=f0cb3f28)
+![Rahul Singh Adhikari, software engineer based in Noida, India](https://raw.githubusercontent.com/adhikarijii/adhikarijii/659b1417ea0637e6acae565dfc11f1d1cb7e57ee/summit.svg)
 
 I build Flutter apps for Android and iOS.
 
