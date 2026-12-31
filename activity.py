@@ -6,7 +6,7 @@ from collections import Counter
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-OWNER = "adhikarijii"
+OWNER = "rahuladhikari03"
 
 
 def public_pages(endpoint):
