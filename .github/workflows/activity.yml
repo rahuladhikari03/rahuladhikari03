@@ -1,0 +1,22 @@
+name: Refresh public activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 activity.py
+      - name: Update the activity graphic only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add activity.svg
+          git diff --cached --quiet || git commit -m "Refresh public activity graphic"
+          git push
