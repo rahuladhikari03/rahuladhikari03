@@ -4,7 +4,7 @@ I build Flutter apps for Android and iOS.
 
 I'm learning data engineering with Python and SQL.
 
-[LinkedIn](https://www.linkedin.com/in/rahul-singh-adhikari-rsa/) · [Public contributions](https://github.com/adhikarijii#js-contribution-activity-description)
+[Portfolio](https://adhikarijii.github.io/) · [LinkedIn](https://www.linkedin.com/in/rahul-singh-adhikari-rsa/) · [Public contributions](https://github.com/adhikarijii#js-contribution-activity-description)
 
 ![](./ridge.svg)
 
@@ -18,10 +18,21 @@ I'm learning data engineering with Python and SQL.
 
 ![](./ridge.svg)
 
-## From mobile apps to data pipelines
+## Skills and learning
 
-**Current focus** · Python, SQL and PostgreSQL  
-**Next** · Build an ETL pipeline, model the data and test for duplicates  
-**Later** · Schedule jobs with Airflow and explore dbt, Spark and AWS
+| Focus | Tools and practice |
+| --- | --- |
+| Mobile engineering | Flutter, Dart, Firebase, REST APIs, Android and iOS |
+| Data analysis projects | Python, Jupyter, Seaborn and Power BI |
+| Currently studying | Python for data engineering, SQL and PostgreSQL |
+| Next project | Build a small ETL pipeline and test it for duplicate records |
+
+![](./ridge.svg)
+
+## Public repository activity
+
+![Monthly commits and longest active streak across my public repositories](./activity.svg)
+
+This 24-month view counts commits across my public, non-fork repositories, including contributions from collaborators. The streak counts consecutive UTC days with commits. The daily refresh excludes identified bot accounts.
 
 ![Flutter](https://img.shields.io/badge/Flutter-0A2032?style=flat&logoColor=84EFDA&logo=flutter) ![Dart](https://img.shields.io/badge/Dart-0A2032?style=flat&logoColor=84EFDA&logo=dart) ![Firebase](https://img.shields.io/badge/Firebase-0A2032?style=flat&logoColor=84EFDA&logo=firebase) ![Python](https://img.shields.io/badge/Python-0A2032?style=flat&logoColor=84EFDA&logo=python) ![Jupyter](https://img.shields.io/badge/Jupyter-0A2032?style=flat&logoColor=84EFDA&logo=jupyter)
